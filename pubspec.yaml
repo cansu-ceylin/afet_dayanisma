@@ -1,0 +1,45 @@
+name: afet_dayanisma
+description: "Afet Dayanışma - afet anında ve sonrasında yardımlaşma uygulaması."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  audioplayers: ^6.1.0
+  url_launcher: ^6.3.0
+  geolocator: ^14.1.2
+  http: ^1.2.2
+  battery_plus: ^7.1.2
+  android_intent_plus: ^6.1.0
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+
+# Uygulama ikonu: `dart run flutter_launcher_icons` ile tüm boyutlar üretilir.
+flutter_launcher_icons:
+  ios: true
+  android: true
+  image_path: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#D32F2F"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  macos:
+    generate: true
+    image_path: "assets/icon/app_icon_mac.png"
